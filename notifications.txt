@@ -1,0 +1,4 @@
+Placement Management System
+Feature: Placement Status Notifications
+Purpose: Notify students about application status updates.
+Status: Planned
