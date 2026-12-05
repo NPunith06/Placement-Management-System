@@ -1,2 +1,5 @@
 Application ID: 501
-Status: Applied
+Student ID: 101
+Company: ABC Technologies
+Status: Submitted
+Eligibility: Verified
