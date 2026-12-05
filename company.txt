@@ -1,2 +1,5 @@
 Company: ABC Technologies
 Job Role: Software Developer
+Location: Bengaluru
+Vacancies: 10
+Required Skills: Java, Python, SQL
