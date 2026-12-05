@@ -1,0 +1,5 @@
+Placement Notification Module
+
+1. Notify students about new placement opportunities.
+2. Send reminders about application deadlines.
+3. Inform students about application status updates.
