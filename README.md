@@ -2,5 +2,5 @@
 
 Student Profile and Company Jobs Management
 
-Main branch version: Placement Management System
+Abort practice: Main branch version
 Remote update: Changes made directly through GitHub.
