@@ -2,5 +2,5 @@
 
 Student Profile and Company Jobs Management
 
-A system to manage college placements.
+Main branch version: Placement Management System
 Remote update: Changes made directly through GitHub.
