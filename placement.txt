@@ -3,4 +3,3 @@ Student ID: 101
 Company: ABC Technologies
 Status: Submitted
 Eligibility: Verified
-Incorrect Rule: All students are eligible regardless of academic status.
