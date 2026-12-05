@@ -1,6 +1,1 @@
-# Placement Management System
-
-Student Profile and Company Jobs Management
-
-Main branch version: Placement Management System
-Remote update: Changes made directly through GitHub.
+Placement Management System with Dashboard and Application Tracking
